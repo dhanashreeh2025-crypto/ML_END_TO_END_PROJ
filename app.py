@@ -10,7 +10,7 @@ model = load_model()
 
 # Add the title
 st.title("End to End ML Project")
-st.subheader("by Utkarsh Gaikwad")
+# st.subheader("by ETLHive ML Training session")
 
 # Add user inputs
 sep_len = st.number_input("Sepal Length : ", min_value=0.00, step=0.01)
